@@ -1,0 +1,38 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+
+# Archivos generados
+dist/
+build/
+output/
+*.log
+*.csv
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Datos locales
+data/*.xlsx
+logs/
+screenshots/
+vep_pdfs/
